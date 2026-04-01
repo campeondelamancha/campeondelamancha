@@ -6,16 +6,17 @@
 	<link href="/css/main.css" type = "text/css" rel="stylesheet" />
 </head>
 <body>
-	<h1>jan mejía-toro</h1>
-	<h3> 
-		<a href="/es/index.html"><ins>home</ins></a>&emsp;  
-		<a href="/es/blog.html"> <ins>blog</ins></a>&emsp; 
-		<a href="/es/gallery.html"> <ins>photography</ins></a>&emsp;
-		<a href="/es/contact.html"> <ins>contact</ins></a>&emsp;
-	</h3>
+	<div id="header"></div>
 
 <footer>
 <p> <a href="es/main.html"> Español?</a></p>
 </footer>
 </body>
+<script>
+fetch('header.html')
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById('header').innerHTML = data;
+});
+</script>
 </html>

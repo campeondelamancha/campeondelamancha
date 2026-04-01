@@ -6,13 +6,7 @@
 	<link href="/css/main.css" type = "text/css" rel="stylesheet" />
 </head>
 <body>
-	<h1>jan mejía-toro</h1>
-	<h3> 
-		<a href="index.html"><ins>home</ins></a>&emsp;  
-		<a href="blog.html"> <ins>blog</ins></a>&emsp; 
-		<a href="gallery.html"> <ins>photography</ins></a>&emsp;
-		<a href="contact.html"> <ins>contact</ins></a>&emsp;
-	</h3>
+	<div id="header"></div>
 	<h2> Gallery
 	</h2>
 	<p> <em>Film</em> </p>
@@ -20,8 +14,15 @@
 	<img src="/gallery/build.jpeg" title="A building in central Asheville." style="max-width:100%">
 	<p> In Cabo Rojo, PR.</p>
 	<img src="/gallery/crab.jpeg" title="A crab in Cabo Rojo, PR." style="max-width:100%">
-<footer>
+<!--footer>
 <p> <a href="es/galeria.html"> Español?</a></p>
-</footer>
+</footer!-->
 </body>
+<script>
+fetch('header.html')
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById('header').innerHTML = data;
+});
+</script>
 </html>

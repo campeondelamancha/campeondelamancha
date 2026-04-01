@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Jan Mejía-Toro</title>
+	<link href="/css/main.css" type = "text/css" rel="stylesheet" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+</head>
+<body>
+	<div id="header"></div>
+
+<footer>
+<p> <a href="/index.html"> English?</a></p>
+</footer>
+</body>
+<script>
+fetch('header.html')
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById('header').innerHTML = data;
+});
+</script>
+</html>

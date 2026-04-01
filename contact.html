@@ -6,17 +6,18 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 </head>
 <body>
-	<h1>jan mejía-toro</h1>
-	<h3> 
-		<a href="index.html"><ins>home</ins></a>&emsp;  
-		<a href="blog.html"> <ins>blog</ins></a>&emsp; 
-		<a href="gallery.html"> <ins>photography</ins></a>&emsp;
-		<a href="contact.html"> <ins>contact</ins></a>&emsp;
-	</h3>
+	<div id="header"></div>
 	<h2> Contact </h2>
-	<p> jan(at)mejiatoro(dot)com</p>
-<footer>
+	<p> jan (at) mejiatoro (dot) com</p>
+<!--footer>
 <p> <a href="es/contacto.html"> Español?</a></p>
-</footer>
+</footer!-->
 </body>
+<script>
+fetch('header.html')
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById('header').innerHTML = data;
+});
+</script>
 </html>

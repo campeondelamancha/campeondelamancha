@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+	<title>Jan Mejía-Toro</title>
+	<link href="/css/main.css" type = "text/css" rel="stylesheet" />
+</head>
+<body>
+	<div id="header"></div>
+    <h2>Projects</h2>
+    <p> <em>GetHomeSafe</em> </p>
+
+    <iframe width="400" height="560" src="https://www.youtube-nocookie.com/embed/xEIEMdesdaM" title="GetHomeSafe Demo" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<!--footer>
+<p> <a href="es/main.html"> Español?</a></p>
+</footer!-->
+</body>
+<script>
+fetch('header.html')
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById('header').innerHTML = data;
+});
+</script>
+</html>
