@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fall 2026 Philomathean moderatorial election in Bench 4</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 1.25rem auto; padding: 0 1rem; max-width: 1200px; color: #202122; background: #fff; font: 16px/1.6 Arial, Helvetica, sans-serif; }
+h1 { margin: 0 0 1rem; padding-bottom: .2em; border-bottom: 1px solid #a2a9b1; font: normal 1.8rem/1.3 Georgia, "Times New Roman", serif; }
+a { color: #36c; }
+.infobox { float: right; width: 420px; max-width: 100%; margin: 0 0 1rem 1rem; padding: 4px; border: 1px solid #a2a9b1; background: #f8f9fa; font-size: .9rem; line-height: 1.5; }
+.infobox-title { padding: .25em; text-align: center; font-size: 1.12rem; font-weight: 700; }
+.bench-title { padding: 0 0 .45em; text-align: center; font-weight: 700; }
+.emblem { padding: .2em 0 .45em; border-bottom: 1px solid #a2a9b1; text-align: center; }
+.emblem img { display: block; width: 50px; height: auto; margin: auto; }
+.timeline { display: grid; grid-template-columns: 1fr 1.2fr 1fr; align-items: center; gap: .25em; padding: .5em 0; border-bottom: 1px solid #a2a9b1; text-align: center; }
+.timeline span:first-child { text-align: left; }
+.timeline span:last-child { text-align: right; }
+.members { padding: .5em 0; border-bottom: 1px solid #a2a9b1; text-align: center; font-size: 1rem; }
+.turnout { width: 100%; margin: .4em 0; border-collapse: collapse; }
+.turnout th { width: 35%; text-align: left; }
+.turnout td { text-align: center; }
+.candidate-group { width: 100%; margin: .4em 0; border-collapse: collapse; table-layout: auto; }
+.candidate-group th { width: 75px; padding: .2em; text-align: left; vertical-align: middle; white-space: nowrap; }
+.candidate-group td { width: 150px; padding: .2em; text-align: center; vertical-align: middle; }
+.candidate-group .profile-cell { padding: 0 .15em .2em; border-bottom: 6px solid; }
+.candidate-group .profile-cell img, .portrait-placeholder { display: block; width: 150px; height: 200px; max-width: 100%; margin: 0 auto; object-fit: cover; }
+.infobox hr { border: 0; border-top: 1px solid #a2a9b1; margin: .5em 0; }
+.office-status { display: grid; grid-template-columns: 1fr 1fr; gap: .5em; padding: .4em; border-top: 1px solid #a2a9b1; }
+.office-status div:last-child { text-align: right; }
+main::after { display: block; clear: both; content: ""; }
+@media (max-width: 640px) {
+  body { margin: .5rem auto; padding: 0 .5rem; }
+  .infobox { float: none; width: 100%; margin: 0 auto 1rem; }
+  .candidate-group td { width: auto; }
+  .candidate-group .profile-cell img, .portrait-placeholder { width: 75px; height: 100px; }
+}
+
+body { margin: 0; padding: 0; max-width: none; }
+h1 { margin: 0; padding: 0; border: 0; font: normal 1.8rem/1.3 Georgia, "Times New Roman", serif; }
+.wiki-header { border-bottom: 1px solid #a2a9b1; background: #fff; }
+.wiki-header-inner, .page-toolbar-inner { max-width: 1440px; margin: 0 auto; padding: 0 1.5rem; }
+.wiki-header-inner { min-height: 88px; display: flex; align-items: center; gap: 1.5rem; }
+.wiki-brand { flex: 0 0 270px; display: flex; align-items: center; gap: 10px; }
+.menu-icon { width: 28px; display: flex; flex-direction: column; gap: 4px; padding: 5px; }
+.menu-icon i { display: block; width: 18px; height: 2px; background: #54595d; }
+.wiki-logo-icon { width: 50px; height: 50px; flex: none; }
+.wiki-wordmark { display: flex; flex-direction: column; gap: 2px; }
+.wiki-wordmark img:first-child { display: block; width: 140px; height: auto; }
+.wiki-wordmark img:last-child { display: block; width: 140px; height: auto; }
+.search-fake { display: flex; align-items: stretch; flex: 1; width: 100%; max-width: 450px; height: 36px; border: 1px solid #a2a9b1; border-radius: 2px; color: #72777d; font-size: .875rem; }
+.search-fake-label { display: flex; align-items: center; flex: 1; padding: 0 12px; }
+.search-fake-button { display: flex; align-items: center; padding: 0 12px; border-left: 1px solid #a2a9b1; background: #f8f9fa; color: #202122; font-weight: 600; }
+.personal-tools { display: flex; gap: 1rem; margin-left: auto; color: #36c; font-size: .875rem; white-space: nowrap; }
+.page-toolbar { border-bottom: 1px solid #a2a9b1; background: #fff; }
+.page-toolbar-inner { min-height: 44px; display: flex; align-items: stretch; justify-content: space-between; gap: 1rem; }
+.page-tab-group, .page-views { display: flex; align-items: stretch; gap: .75rem; white-space: nowrap; }
+.page-tab, .contents-tab { display: inline-flex; align-items: center; gap: .4rem; padding: .65rem .35rem .5rem; color: #54595d; font-size: .875rem; }
+.page-tab-active { border-bottom: 2px solid #202122; color: #202122; font-weight: 600; }
+.contents-tab { border-bottom: 2px solid #36c; color: #36c; font-weight: 600; }
+.contents-icon { display: grid; width: 16px; gap: 3px; }
+.contents-icon i { display: block; height: 2px; background: currentColor; }
+.page-views { color: #54595d; font-size: .875rem; }
+.wiki-layout { display: grid; grid-template-columns: 180px minmax(0, 1fr); align-items: start; gap: 2rem; max-width: 1440px; margin: 0 auto; padding: 1.25rem 1.5rem; }
+.contents-panel { position: sticky; top: 1rem; padding-right: 1rem; color: #54595d; font-size: .875rem; }
+.contents-heading { display: flex; justify-content: space-between; align-items: center; margin-bottom: .6rem; padding-bottom: .45rem; border-bottom: 1px solid #eaecf0; color: #202122; }
+.contents-hide { color: #54595d; font-size: .8rem; font-weight: normal; }
+.contents-current { display: block; padding: .35rem .55rem; border-left: 2px solid #36c; color: #202122; }
+.wiki-layout main { min-width: 0; }
+.page-title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin: 0 0 1rem; padding-bottom: .35rem; border-bottom: 1px solid #a2a9b1; }
+.languages-option { display: inline-flex; align-items: center; gap: .4rem; margin-top: .15rem; padding: .4rem .65rem; border: 1px solid #a2a9b1; border-radius: 2px; background: #fff; color: #36c; font-size: .875rem; white-space: nowrap; }
+.languages-option svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+@media (max-width: 960px) {
+  .wiki-header-inner { flex-wrap: wrap; gap: .75rem; padding: .75rem 1rem; }
+  .wiki-brand { flex-basis: 250px; }
+  .search-fake { order: 3; flex-basis: 100%; max-width: none; }
+  .wiki-layout { grid-template-columns: 1fr; gap: 0; padding: 1rem; }
+  .contents-panel { position: static; margin-bottom: 1rem; padding: .5rem .65rem; border: 1px solid #c8ccd1; }
+  .contents-heading { margin-bottom: .25rem; border: 0; }
+  .page-toolbar-inner { padding: 0 1rem; overflow-x: auto; }
+}
+@media (max-width: 640px) {
+  body { margin: 0; padding: 0; }
+  .wiki-header-inner { padding: .5rem .65rem; gap: .5rem; }
+  .wiki-brand { flex: 1 1 auto; gap: 6px; }
+  .wiki-logo-icon { width: 40px; height: 40px; }
+  .wiki-wordmark img:first-child { width: 116px; }
+  .wiki-wordmark img:last-child { width: 116px; }
+  .personal-tools { gap: .55rem; font-size: .78rem; }
+  .personal-tools span:first-child { display: none; }
+  .wiki-layout { padding: .75rem; }
+  .page-title-row { flex-wrap: wrap; }
+  .languages-option { margin-left: auto; }
+  .infobox { float: none; width: 100%; margin: 0 0 1rem; }
+  .candidate-group td { width: auto; }
+  .candidate-group .profile-cell img, .portrait-placeholder { width: 75px; height: 100px; }
+  .page-views { gap: .5rem; }
+}
+
+</style>
+</head>
+<body>
+<header class="wiki-header">
+<div class="wiki-header-inner">
+<div class="wiki-brand" aria-label="Wikipedia">
+<span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+<img class="wiki-logo-icon" src="../2024%20United%20States%20presidential%20election%20-%20Wikipedia_files/enwiki-25_hW0Z.svg" alt="">
+<span class="wiki-wordmark"><img src="../2024%20United%20States%20presidential%20election%20-%20Wikipedia_files/wikipedia-wordmark-en-25_hW0Z.svg" alt="Wikipedia"><img src="../2024%20United%20States%20presidential%20election%20-%20Wikipedia_files/wikipedia-tagline-en-25_hW0Z.svg" alt="The Free Encyclopedia"></span>
+</div>
+<div class="search-fake" aria-hidden="true"><span class="search-fake-label">Search Wikipedia</span><span class="search-fake-button">Search</span></div>
+<div class="personal-tools" aria-hidden="true"><span>Donate</span><span>Create account</span><span>Log in</span></div>
+</div>
+</header>
+<div class="page-toolbar" aria-hidden="true">
+<div class="page-toolbar-inner">
+<div class="page-tab-group"><span class="contents-tab"><span class="contents-icon"><i></i><i></i><i></i></span>Contents</span><span class="page-tab page-tab-active">Article</span><span class="page-tab">Talk</span></div>
+<div class="page-views"><span class="page-tab page-tab-active">Read</span><span class="page-tab">View source</span><span class="page-tab">View history</span><span class="page-tab">Tools</span></div>
+</div>
+</div>
+<div class="wiki-layout">
+<aside class="contents-panel" aria-label="Contents"><div class="contents-heading"><strong>Contents</strong><span class="contents-hide">hide</span></div><span class="contents-current">(Top)</span></aside>
+<main>
+<div class="page-title-row">
+<h1>Fall 2026 Philomathean moderatorial election in Bench 4</h1>
+<span class="languages-option" aria-hidden="true"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8"></circle><path d="M2 10h16M10 2a13 13 0 0 1 0 16M10 2a13 13 0 0 0 0 16"></path></svg><span>Languages</span></span>
+</div>
+<aside class="infobox" aria-label="Bench 4 election information">
+<div class="infobox-title">Fall 2026 Philomathean moderatorial election</div>
+<div class="bench-title">Bench 4 results</div>
+<div class="emblem"><img src="../2024%20United%20States%20presidential%20election%20-%20Wikipedia_files/fancyPhi_withbird.svg" alt="Phi with a bird"></div>
+<div class="timeline"><span>← Spring 2026</span><strong>December 4, 2026</strong><span>Spring 2027 →</span></div>
+<div class="members">45 members in good standing<br>20 present<br>11 needed to win</div>
+<table class="turnout"><tbody><tr><th scope="row">Turnout</th><td>44.4% (down 2.3 pp)</td></tr></tbody></table>
+<table class="candidate-group"><tbody><tr><td><span aria-hidden="true">&nbsp;</span></td><td class="profile-cell" style="border-bottom-color:#E81B23"><img src="../2024%20United%20States%20presidential%20election%20-%20Wikipedia_files/az.jpeg" alt="Albert Zeng" decoding="async" loading="eager"></td><td class="profile-cell" style="border-bottom-color:#0044C9"><img src="../2024%20United%20States%20presidential%20election%20-%20Wikipedia_files/ng.jpeg" alt="Nathaniel Grazian" decoding="async" loading="eager"></td></tr><tr><th scope="row">Nominee</th><td><strong>Albert Zeng</strong></td><td>Nathaniel Grazian</td></tr><tr><th scope="row">Party</th><td>PSWP (Marxist)</td><td>SWPP (Maoist)</td></tr><tr><th scope="row">Home state</th><td>Pennsylvania</td><td>New York</td></tr><tr><th scope="row">Popular vote</th><td><strong>1</strong></td><td>0</td></tr><tr><th scope="row">Percentage</th><td><strong>100%</strong></td><td>0%</td></tr></tbody></table>
+<hr>
+<table class="candidate-group"><tbody><tr><td><span aria-hidden="true">&nbsp;</span></td><td class="profile-cell" style="border-bottom-color:#ea580c"><div class="portrait-placeholder" role="img" aria-label="Blank portrait for Firesex"></div></td><td class="profile-cell" style="border-bottom-color:#15803d"><img src="../2024%20United%20States%20presidential%20election%20-%20Wikipedia_files/ron.jpg" alt="RON" decoding="async" loading="eager"></td></tr><tr><th scope="row">Nominee</th><td>Firesex</td><td>RON</td></tr><tr><th scope="row">Party</th><td>Orange</td><td>Green</td></tr><tr><th scope="row">Home state</th><td></td><td></td></tr><tr><th scope="row">Popular vote</th><td>0</td><td>0</td></tr><tr><th scope="row">Percentage</th><td>0%</td><td>0%</td></tr></tbody></table>
+<div class="office-status"><div><strong>President before election</strong><br>Joe Biden<br>Democratic</div><div><strong>Elected President</strong><br>Donald Trump<br>Republican</div></div>
+</aside>
+<p>The Bench 4 election took place on December 4, 2026, as part of the <a href="../2026_sp_el.html">Fall 2026 Philomathean moderatorial election</a>.</p>
+<p><strong>Albert Zeng</strong> won Bench 4 with 1 vote (100%). Nathaniel Grazian, Firesex, and RON each received 0 votes.</p>
+</main>
+</div>
+</body>
+</html>
